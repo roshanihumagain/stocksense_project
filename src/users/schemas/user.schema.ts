@@ -19,6 +19,9 @@ export class User {
 
   @Prop({ required: true, select: false })
   password: string;
+
+  createdAt: Date;
+  updatedAt: Date;
 }
 
 export const UserSchema = SchemaFactory.createForClass(User);
