@@ -44,14 +44,14 @@ export default function LoginForm() {
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
       <div>
-        <label className="mb-2 block text-sm font-medium">
+        <label className="mb-2 block text-sm font-semibold text-[#17243a]">
           Email Address
         </label>
         <input
           {...register("email")}
           type="email"
           placeholder="Enter your email"
-          className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-teal-600"
+          className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-[#17243a] placeholder:text-gray-400 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100"
         />
         {errors.email && (
           <p className="mt-1 text-sm text-red-600">
@@ -61,12 +61,14 @@ export default function LoginForm() {
       </div>
 
       <div>
-        <label className="mb-2 block text-sm font-medium">Password</label>
+        <label className="mb-2 block text-sm font-semibold text-[#17243a]">
+          Password
+        </label>
         <input
           {...register("password")}
           type="password"
           placeholder="Enter your password"
-          className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-teal-600"
+          className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-[#17243a] placeholder:text-gray-400 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100"
         />
         {errors.password && (
           <p className="mt-1 text-sm text-red-600">
@@ -94,4 +96,3 @@ export default function LoginForm() {
     </form>
   );
 }
-
